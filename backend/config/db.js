@@ -1,3 +1,4 @@
+// Fayl: backend/config/db.js
 // MongoDB-yə qoşulma
 const mongoose = require('mongoose');
 

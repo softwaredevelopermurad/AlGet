@@ -1,3 +1,4 @@
+// Fayl: backend/utils/generateToken.js
 const jwt = require('jsonwebtoken');
 
 // JWT yaradıb httpOnly cookie-yə yazır (JavaScript onu oxuya bilmir)

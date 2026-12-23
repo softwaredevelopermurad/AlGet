@@ -1,3 +1,4 @@
+// Fayl: backend/app.js
 // Layihənin giriş nöqtəsi
 const path = require('path');
 // .env config qovluğundadır, ona görə yolu göstəririk

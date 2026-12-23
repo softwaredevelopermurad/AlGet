@@ -1,3 +1,4 @@
+// Fayl: backend/models/Cart.js
 // Hər istifadəçinin bir səbəti var
 const mongoose = require('mongoose');
 

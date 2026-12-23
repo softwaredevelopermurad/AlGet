@@ -1,3 +1,4 @@
+// Fayl: backend/models/Category.js
 const mongoose = require('mongoose');
 
 module.exports = mongoose.model('Category', new mongoose.Schema({
